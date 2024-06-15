@@ -26,11 +26,13 @@ Its features booms, it begins to own some Python-like stdlibs, its pysugar gets 
 
 
 ## The Newer package URL
+<!--Please keep this title still. README.md contains a link to it.-->
 As mentioned above, since the original url became 404,
 the pylib was once planned to be removed from official package list (mentained at [nim-lang/packages repo](https://github.com/nim-lang/packages/).
 
 However, such a absence would trigger sentimentality. Therefore, the url in official package list was updated
 instead of removed in [this commit](https://github.com/nim-lang/packages/commit/d74b9bbe778cde62803df6567c8295bf9dfddfa0), meaning the URL of pylib being updated since Jun 15, 2024, with its version of 0.9.0 at that time, whereas its origin version was 0.4 . 
 
+---
 
 More development to be seen!
