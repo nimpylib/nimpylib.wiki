@@ -12,6 +12,10 @@ That's, to rewrite AST `BracketExpr(ls, ExprColonExpr(a, b))` as `BracketExpr(ls
 
 That's what'll be done within `def macro`, on each expression.
 
+---
+
+However, none of `ls[:b]`, `ls[b:]`, `ls[:]` is valid Nim AST.
+
 ## str literal concatenate
 
 You may once write some code like following:
