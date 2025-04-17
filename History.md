@@ -1,7 +1,7 @@
 Welcome to the pylib history wiki!
 
 ## Born
-Pylib was born in Aug 24, 2017 by Danil Yarantsev (Yardanico).
+Pylib was born in Aug 24, 2017 by Danil Yarantsev (Yardanico, [Tiberiumk in reddit](https://www.reddit.com/user/Tiberiumk/) ).
 
 With the effort of several core developers, it was growing, till about 2022,
 
